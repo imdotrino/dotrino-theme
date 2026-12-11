@@ -11,6 +11,12 @@ de este paquete y no una edición por app.
 
 ## Uso (Vite)
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```bash
 npm i @dotrino/theme
 ```
